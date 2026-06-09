@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Govind Sharma
 - 👀 I’m interested in exploring AI world and other technologies
-- 🌱 I’m currently learning web development
-- 100+ Questions on LeetCode in Java  
+- 🌱 I’m currently learning  Backend  development
+- 150+ Questions on LeetCode in Java  
 - 📫  reach me ; gs17112015@gmail.com
 
